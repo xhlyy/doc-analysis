@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# 别把分析过的原始文档提交进仓库
+*.docx
+*.doc
+*.xlsx
+*.pptx
+*.pdf
