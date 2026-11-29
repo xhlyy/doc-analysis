@@ -1,6 +1,6 @@
 # 文档分析 skill（doc-analysis）
 
-![ci](https://github.com/<you>/doc-analysis/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/xhlyy/doc-analysis/actions/workflows/ci.yml/badge.svg)
 
 一个让「分析文档」不再等于「逐段复述」的 agent skill：先建结构地图，再取证据，最后才写判断，每条判断都能回溯到具体位置。
 
@@ -30,7 +30,7 @@
 ### DeepSeek Harness
 
 ```bash
-git clone https://github.com/<you>/doc-analysis.git
+git clone https://github.com/xhlyy/doc-analysis.git
 # 用户级（所有项目可用）
 cp -r doc-analysis ~/.dsh/skills/
 # 或项目级
